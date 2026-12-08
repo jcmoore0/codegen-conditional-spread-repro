@@ -1,0 +1,17 @@
+fragment UserMin on User {
+  id
+}
+
+fragment UserFull on User {
+  name
+  email
+}
+
+query GetUser($full: Boolean!) {
+  user {
+    ...UserMin
+    ... @include(if: $full) {
+      ...UserFull
+    }
+  }
+}

@@ -1,0 +1,8 @@
+schema: ./schema.graphql
+documents: ./query.graphql
+generates:
+  ./out.ts:
+    plugins:
+      - typescript-operations
+    config:
+      inlineFragmentTypes: combine

@@ -1,0 +1,12 @@
+{
+  "name": "codegen-conditional-spread-repro",
+  "private": true,
+  "scripts": {
+    "generate": "graphql-codegen --config codegen.yml"
+  },
+  "devDependencies": {
+    "@graphql-codegen/cli": "8.0.0",
+    "@graphql-codegen/typescript-operations": "7.0.3",
+    "graphql": "17.1.0"
+  }
+}
